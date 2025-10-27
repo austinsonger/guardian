@@ -1,6 +1,6 @@
 module github.com/raystack/guardian
 
-go 1.20
+go 1.23.0
 
 require (
 	cloud.google.com/go/bigquery v1.56.0
@@ -39,7 +39,7 @@ require (
 	go.opentelemetry.io/otel/exporters/stdout/stdouttrace v1.11.2
 	go.opentelemetry.io/otel/sdk v1.14.0
 	golang.org/x/net v0.17.0
-	golang.org/x/oauth2 v0.13.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sync v0.3.0
 	google.golang.org/api v0.139.0
 	google.golang.org/genproto v0.0.0-20231030173426-d783a09b4405
@@ -54,8 +54,7 @@ require (
 
 require (
 	cloud.google.com/go v0.110.9 // indirect
-	cloud.google.com/go/compute v1.23.2 // indirect
-	cloud.google.com/go/compute/metadata v0.2.3 // indirect
+	cloud.google.com/go/compute/metadata v0.3.0 // indirect
 	cloud.google.com/go/longrunning v0.5.3 // indirect
 	github.com/Azure/go-ansiterm v0.0.0-20230124172434-306776ec8161 // indirect
 	github.com/Microsoft/go-winio v0.6.0 // indirect
