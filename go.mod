@@ -28,7 +28,7 @@ require (
 	github.com/raystack/salt v0.3.0
 	github.com/robfig/cron/v3 v3.0.1
 	github.com/sergi/go-diff v1.0.0
-	github.com/sirupsen/logrus v1.9.0
+	github.com/sirupsen/logrus v1.9.1
 	github.com/spf13/cobra v1.6.1
 	github.com/stretchr/testify v1.8.4
 	github.com/uptrace/opentelemetry-go-extra/otelgorm v0.1.17
